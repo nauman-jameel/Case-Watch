@@ -1,0 +1,152 @@
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+/* Toasts render into body through a portal so no animated ancestor can capture them. */
+.cw-toast-region {
+  position: fixed;
+  top: var(--space-24);
+  right: var(--space-24);
+  z-index: var(--z-toast);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+/* Dialogs render inside .app-main; keep the toolbar search width rule off their form fields. */
+.app-main .dialog .field .input:has(> input[type="search"]) { width: auto; }
+
+/* Sidebar toggle: always visible, and the collapsed rail works on every page (the design only had it on detail boards). */
+html body .app.app>.sidebar .cw-sb-top{display:flex!important;align-items:center!important;justify-content:space-between!important}
+html body .app.app>.sidebar .cw-sb-top .cw-pin{display:inline-grid!important;place-items:center;opacity:1!important}
+html body .app.app:not(:has(#cw-pin:checked)){--_sbw:72px!important;grid-template-columns:72px minmax(0,1fr) var(--_pw,0px)!important}
+html body .app.app:not(:has(#cw-pin:checked))>.sidebar{width:72px!important;padding:20px 12px!important;overflow:visible}
+html body .app.app:not(:has(#cw-pin:checked))>.sidebar :is(.nav-label,.sidebar-label,.cw-me-text,kbd,.cw-me-logout){display:none!important}
+html body .app.app:not(:has(#cw-pin:checked))>.sidebar .nav-item>.badge{display:none!important}
+html body .app.app:not(:has(#cw-pin:checked))>.sidebar .nav-item{justify-content:center!important;padding-inline:0!important;gap:0!important}
+html body .app.app:not(:has(#cw-pin:checked))>.sidebar .cw-sb-top{flex-direction:column!important;justify-content:flex-start!important;gap:8px!important;padding-inline:0!important}
+html body .app.app:not(:has(#cw-pin:checked))>.sidebar .cw-sb-logo{display:none!important}
+html body .app.app:has(#cw-pin:checked){grid-template-columns:240px minmax(0,1fr) var(--_pw,0px)!important}
+html body .app.app:has(#cw-pin:checked)>.sidebar{width:240px!important}
+
+/* No sideways scrolling anywhere: hidden tooltips and decorative layers poke past panel edges. */
+html, body, #root { overflow-x: clip; }
+html body :is(.app, .app-main, .page, .pdw-xl, .pdw-l, .pdw-r, .pdw-head, .pdw-scroll, .od-sheet, .od-l, .od-r, .od2, .ad-sheet, .ad-body, .sheet, .dialog, .panel-body, .rv-sx-list, .fl-auth, .fl-frame, .fl-pane, .ob) { overflow-x: clip !important; }
+
+/* Cases and Treatments tables reuse the Patients list rows with their own columns. */
+html body .pl-list .pl-row.ct-row{grid-template-columns:var(--ct-cols)!important}
+html body .pl-row.ct-row>*{min-width:0}
+html body .pl-row.ct-row .pl-2{min-width:0}
+html body .pl-row.ct-row .pl-2>*{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block}
+html body .pl-row.ct-head{min-height:36px!important;cursor:default!important;background:transparent!important;box-shadow:none!important}
+html body .pl-row.ct-head span{font-size:12px;font-weight:500;color:var(--fg-muted);white-space:nowrap}
+
+/* No underline on patient names in lists. */
+html body .pl-item>.pl-row:hover .pl-name{text-decoration:none!important}
+
+/* One stable avatar colour per patient in the Cases and Treatments tables (the design colours by row position). */
+html body .app-main .avatar.avatar[data-pc="0"]{background:#EDE9FE!important;color:#6D28D9!important}
+html body .app-main .avatar.avatar[data-pc="1"]{background:#DDF3E8!important;color:#1F7A55!important}
+html body .app-main .avatar.avatar[data-pc="2"]{background:#FDE9D6!important;color:#B45A12!important}
+html body .app-main .avatar.avatar[data-pc="3"]{background:#DCEBFB!important;color:#1D5FA8!important}
+html body .app-main .avatar.avatar[data-pc="4"]{background:#FBE0EA!important;color:#B02A5B!important}
+html body .app-main .avatar.avatar[data-pc="5"]{background:#E3F3F4!important;color:#13787F!important}
+
+/* Side drawers (patient overview, appointment and request details) sit on the page without a dimmed scrim.
+   The notification detail drawer (.od2-scrim) keeps its scrim. */
+html body .scrim:is(.od-scrim, .ad-scrim){background:transparent!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;pointer-events:none}
+html body .scrim:is(.od-scrim, .ad-scrim)>.sheet{pointer-events:auto}
+html body .scrim.ad-scrim>.ad-bd{display:none}
+html body .scrim.od2-scrim{background:color-mix(in srgb,var(--fg-default) 45%,transparent)!important}
+html body .od2 .panel-header{display:flex;align-items:flex-start;gap:var(--space-12)}
+html body .od2 .panel-header .panel-heading{flex:1;min-width:0}
+html body .od2 .od2-close{flex:none;margin-inline-start:auto}
+
+/* Collapsed sidebar: hide the ⌘K shortcut on the Search item. */
+html body .app.app:not(:has(#cw-pin:checked))>.sidebar nav[aria-label="Quick actions"] .nav-item::after{display:none!important;content:none!important}
+html body .app.app:not(:has(#cw-pin:checked))>.sidebar nav[aria-label="Quick actions"] .nav-item:first-child{border:0!important;background:transparent!important;box-shadow:none!important;border-radius:var(--radius-md)!important}
+
+/* Collapsed sidebar: tooltip on hover/focus for every item (labels are hidden). */
+html body .app>.sidebar .cw-tip{display:none}
+html body .app.app:not(:has(#cw-pin:checked))>.sidebar{overflow:visible!important;z-index:30}
+html body .app.app:not(:has(#cw-pin:checked))>.sidebar :is(.nav-item,.cw-pin){position:relative}
+html body .app.app:not(:has(#cw-pin:checked))>.sidebar :is(.nav-item,.cw-pin):is(:hover,:focus-visible)>.cw-tip{
+  display:block;position:absolute;left:calc(100% + var(--space-12));top:50%;transform:translateY(-50%);z-index:40;
+  padding:var(--space-4) var(--space-8);border-radius:var(--radius-sm);background:var(--fg-default);color:var(--fg-inverse);
+  font:var(--text-body-sm);font-weight:500;white-space:nowrap;pointer-events:none;box-shadow:var(--shadow-md);opacity:1!important;
+  animation:cwTipIn .12s ease-out}
+@keyframes cwTipIn{from{opacity:0;transform:translate(-4px,-50%)}to{opacity:1;transform:translateY(-50%)}}
+
+/* Global search: chevron on the highlighted row instead of "Open" on every row. */
+html body .rv-sx-row .rv-sx-go{display:grid;place-items:center;color:var(--fg-muted)}
+html body .rv-sx-row .rv-sx-go .icon{width:16px;height:16px}
+
+/* Tracker squares: status + date tooltip on hover or keyboard focus. */
+html body .tk-sq.cw-sq{position:relative;cursor:default}
+html body .cw-sq-tip{display:none;position:absolute;left:50%;bottom:calc(100% + 8px);transform:translateX(-50%);z-index:20;
+  align-items:center;gap:var(--space-6,6px);padding:var(--space-6,6px) var(--space-8);border-radius:var(--radius-sm);
+  background:var(--fg-default);color:var(--fg-inverse);font:var(--text-body-sm);white-space:nowrap;pointer-events:none;box-shadow:var(--shadow-md)}
+html body .cw-sq-tip::after{content:"";position:absolute;left:50%;top:100%;transform:translateX(-50%);border:5px solid transparent;border-top-color:var(--fg-default)}
+html body .cw-sq-tip b{font-weight:600}
+html body .cw-sq-tip>span{opacity:.75}
+html body .cw-sq-tip i{width:8px;height:8px;border-radius:2px;background:var(--fg-success)}
+html body .cw-sq-tip i[data-s="m"]{background:var(--fg-danger)}
+html body .cw-sq-tip i[data-s="s"]{background:var(--bg-primary)}
+html body .tk-sq.cw-sq:is(:hover,:focus-visible)>.cw-sq-tip{display:inline-flex}
+html body .tk-scroll .tk-strip{padding-top:40px;margin-top:-40px}
+
+/* Patient action buttons (detail page and patient drawer): icon on every button, Edit icon-only, icons animate on hover.
+   Mirrors the V2-05 board rules so the drawer gets them on every page. */
+html body .app :is(.pdw-ac2,.od-acts){display:flex;align-items:center;gap:var(--space-8)}
+html body .app.app :is(.pdw-ac2,.od-acts) .btn.btn>svg.icon{display:inline-block!important;width:16px!important;height:16px!important}
+html body .app :is(.pdw-ac2,.od-acts) .btn .icon{transition:transform var(--duration-base) var(--ease-standard)}
+html body .app :is(.pdw-ac2,.od-acts) .btn-primary .icon,html body .app :is(.pdw-ac2,.od-acts) .btn-primary .icon *{color:var(--fg-on-primary);stroke:var(--fg-on-primary)!important;fill:none!important;stroke-width:2}
+html body .app :is(.pdw-ac2,.od-acts) :is(.btn-secondary,.icon-btn) .icon{stroke:var(--fg-accent)!important;fill:color-mix(in srgb,var(--fg-accent) 20%,transparent)!important;transition:transform var(--duration-base) var(--ease-standard),fill var(--duration-base) var(--ease-standard)}
+html body .app :is(.pdw-ac2,.od-acts) :is(.btn-primary,.btn-secondary,.icon-btn):hover .icon{transform:scale(1.1);animation:rvIcon .5s cubic-bezier(.3,1.4,.5,1) 1}
+
+/* Needs attention rows: show the date; the action button replaces it on hover or keyboard focus.
+   Rows carry a subtle tint matching their severity icon. */
+html body .od-al{transition:background-color .15s ease,border-color .15s ease}
+html body .od-al[data-sev="red"]{background:color-mix(in srgb,var(--bg-danger-subtle) 45%,var(--bg-surface));border-color:color-mix(in srgb,var(--bg-danger-subtle) 90%,var(--border-subtle))}
+html body .od-al[data-sev="amber"]{background:color-mix(in srgb,var(--bg-warning-subtle) 45%,var(--bg-surface));border-color:color-mix(in srgb,var(--bg-warning-subtle) 90%,var(--border-subtle))}
+html body .od-al[data-sev="red"]:hover{background:var(--bg-danger-subtle)}
+html body .od-al[data-sev="amber"]:hover{background:var(--bg-warning-subtle)}
+html body .od-al .od-act{display:none}
+html body .od-al:is(:hover,:focus-within) .od-act{display:inline-flex;animation:cwFadeIn .12s ease-out}
+html body .od-al:is(:hover,:focus-within) .od-age{display:none}
+@keyframes cwFadeIn{from{opacity:0}to{opacity:1}}
+
+/* Case tree compliance dot: red for Off track (design only had amber, green, slate, purple). */
+html body .ct-dot[data-tone="red"]{background:var(--fg-danger)}
+html body .ct-dot[data-tone="slate"]{background:var(--fg-muted)}
+
+/* Needs attention, empty: centred "All caught up" with an animated check. */
+html body .od-r{display:flex;flex-direction:column}
+html body .od-clear{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:var(--space-8);text-align:center;padding:var(--space-32) var(--space-16)}
+html body .od-clear h3{margin:var(--space-8) 0 0;font:var(--text-label-lg);font-weight:600;color:var(--fg-default)}
+html body .od-clear p{margin:0;max-width:280px;font:var(--text-body-sm);color:var(--fg-secondary)}
+html body .od-clear-ic{position:relative;display:grid;place-items:center;width:72px;height:72px;border-radius:50%;background:var(--bg-success-subtle);animation:odPop .5s cubic-bezier(.34,1.56,.5,1) both}
+html body .od-clear-ic svg{width:44px;height:44px;fill:none;stroke:var(--fg-success);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+html body .od-clear-ic circle{stroke-dasharray:132;stroke-dashoffset:132;animation:odDraw .6s ease-out .15s forwards;opacity:.35}
+html body .od-clear-ic path{stroke-dasharray:30;stroke-dashoffset:30;animation:odDraw .35s ease-out .55s forwards}
+html body .od-clear-ring{position:absolute;inset:0;border-radius:50%;border:2px solid var(--fg-success);opacity:0;animation:odRing 1.4s ease-out .7s 2}
+@keyframes odPop{from{transform:scale(.6);opacity:0}to{transform:scale(1);opacity:1}}
+@keyframes odDraw{to{stroke-dashoffset:0}}
+@keyframes odRing{0%{transform:scale(1);opacity:.45}100%{transform:scale(1.6);opacity:0}}
+@media (prefers-reduced-motion:reduce){html body .od-clear-ic,html body .od-clear-ic *{animation:none!important;stroke-dashoffset:0!important}}
+
+/* Patient drawer: Invited badge beside the name; getting-started panel when there is no case. */
+html body .od-name{display:flex;align-items:center;flex-wrap:wrap;gap:var(--space-8)}
+html body .od-name .badge{font:var(--text-label-sm)}
+html body .od-start .od-clear-ic{background:var(--bg-primary-subtle)}
+html body .od-start .od-clear-ic>.icon{width:28px;height:28px;color:var(--fg-primary);stroke:var(--fg-primary)}
+html body .od-start .od-clear-ring{border-color:var(--bg-primary)}
+html body .od-start p{max-width:320px}
+html body .od-start-acts{display:flex;gap:var(--space-8);margin-top:var(--space-12)}
+html body .tp-empty .btn:disabled{opacity:.5;cursor:not-allowed}
