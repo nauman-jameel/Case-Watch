@@ -1,0 +1,1010 @@
+{
+ "AL-01-Mark-completed": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "AL-02-Mark-no-show": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "AL-03-Status-updated": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "AL-04-No-show-updated": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "AL-05-Trigger-matrix": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css",
+  "treatment.css"
+ ],
+ "AP-01-Appointments": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "AP-02-Appointments-row-actions": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "AT-01-Dashboard-v3-7jxm": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css"
+ ],
+ "AT-08-Patient-billing-nl": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "BL-01-Billing-tab": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "BL-02-Upload-bill": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "BL-03-Bill-uploaded": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "BL-04-Billing-empty": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "BL-05-Who-does-what": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css",
+  "treatment.css"
+ ],
+ "CK-01-Awaiting-check-in": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "CK-01-Awaiting-check-in-q93j": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "CK-02-Checked-in": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "DB-01-Dashboard": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "DB-01-Dashboard-b2t9": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "DC-01-Documents-requested": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "DC-02-Documents-all": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "DC-03-Upload-records": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "FL-AP01-Approvals": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css",
+  "treatment.css",
+  "review.css",
+  "attorney-sync.css"
+ ],
+ "FL-B01-Add-bill-details": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "review.css"
+ ],
+ "FL-L01-Sign-in": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "FL-L02a-Create-account": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "FL-L02b-Firm-details": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "FL-L04a-Application-status": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "FL-L04b-Request-not-approved": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "FL-L04c-Edit-and-resubmit": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "FL-L04d-Account-approved": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "FL-L06-Forgot-password": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "FL-L07-Reset-link-sent": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "FL-L08-Set-new-password": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "FL-L09-Password-updated": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "FL-L14-Welcome": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "FL-L14-Welcome-g1p6": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "FL-L15-Dashboard-empty": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css",
+  "treatment.css",
+  "review.css"
+ ],
+ "FL-L16-A1-Choose-method": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "FL-L16-A2-Code-text": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "FL-L16-B1-Code-default": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "FL-L16-B2-Code-switched": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "FL-L17-Inactivity-warning": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "FL-L18-Signed-out": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "FL-P00a-Cases-tab": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "FL-P00b-Treatments-tab": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "FL-P01-Patients-list": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "FL-P03-Empty-list": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "FL-P04-No-results": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "FL-P05-Add-patient": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "FL-P05b-Add-patient-optional-ze8p": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "FL-P05c-Assign-provider-gnhb": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "FL-P11-Edit-patient": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "FL-P28-Patients-list-deactivated": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "FL-R01-Documents-to-review": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css",
+  "treatment.css",
+  "review.css",
+  "attorney-sync.css"
+ ],
+ "FL-R01b-Documents-grid": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css",
+  "treatment.css",
+  "review.css",
+  "attorney-sync.css"
+ ],
+ "FL-R02-Review-and-create": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css",
+  "treatment.css",
+  "review.css",
+  "attorney-sync.css"
+ ],
+ "FL-R04-Order-form": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css",
+  "treatment.css",
+  "review.css",
+  "attorney-sync.css"
+ ],
+ "FL-R05-Procedure-form": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css",
+  "treatment.css",
+  "review.css",
+  "attorney-sync.css"
+ ],
+ "FL-R07-Nothing-to-action": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css",
+  "treatment.css",
+  "review.css",
+  "attorney-sync.css"
+ ],
+ "FL-R08-Queue-empty": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css",
+  "treatment.css",
+  "review.css",
+  "attorney-sync.css"
+ ],
+ "HP-01-Invitation-email": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "HP-02-Create-password": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "HP-03-Create-password-error": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "HP-04-Provide-details": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "HP-08-Sign-in": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "HP-09-Sign-in-error": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "HP-10-Verification-code": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "HP-10b-Code-text": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "HP-10c-Code-wrong": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "HP-10d-Code-expired": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "HP-11-Forgot-password": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "HP-12-Reset-link-sent": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "HP-13-Set-new-password": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "HP-14-Password-updated": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "HP-15-Profile": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "HP-16-Change-password": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "HP-16b-Settings-two-step": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "HP-17-Change-email-code": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "HP-18-Change-email": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "HP-19-Email-verification-sent": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "HP-20-Verify-email-change": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "LS-01-Orders-list": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "LS-02-Referrals-list": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "LS-03-Procedures-list": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "LS-04-Billing-list": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "LS-05-Place-order-from-list": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "LS-06-Upload-bill-from-list": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "LS-07-Referrals-received": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "LS-07b-Referral-detail": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "NT-01-Notifications-alerts": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css",
+  "treatment.css"
+ ],
+ "NT-01b-Notification-withdrawn": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css",
+  "treatment.css"
+ ],
+ "NT-01c-Notification-reminder": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css",
+  "treatment.css"
+ ],
+ "NT-02-Notifications-updates": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css",
+  "treatment.css"
+ ],
+ "OR-01-Requests-tab": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "OR-03-Place-order": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "OR-05-Order-submitted": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "OR-06-Order-pending": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "OR-07-Order-rejected": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "OR-08-Order-revise": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "OR-09-Order-approved": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "OR-10-Awaiting-facility": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "OR-11-Order-progress": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "OR-12-Order-completed": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "OR-14-Order-triggers": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css",
+  "treatment.css"
+ ],
+ "OR-15-Order-multiple-results": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "PA-01-Patients-list": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "PA-02-Patients-no-results": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "PA-03-Patients-empty": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "PA-04-Patient-overview": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "PA-05-Patient-appointments": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "PA-06-Create-appointment": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "PA-07-Create-recurring": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "PA-08-Create-procedure": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "PA-09-Procedure-submitted": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "PA-10-Procedure-rejected": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "PA-11-Procedure-revise": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "PA-12-Procedure-date-passed": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "PA-13-Procedure-approved": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "PA-15-Reschedule": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "PA-16-Cancel": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "PR-01-Procedure-flow-map": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css",
+  "treatment.css"
+ ],
+ "PR-02-Procedure-statuses": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "PR-03-Attorney-procedure-arrives": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "PR-04-Schedule-procedure": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "PR-05-Procedure-scheduled": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "PR-06-Procedure-triggers": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css",
+  "treatment.css"
+ ],
+ "PR-07-Request-update-email": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "PR-08-Procedure-pending": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "PR-09-Procedure-attended": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "RF-01-Referral-pick-provider": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "RF-02-Referral-details": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "RF-03-Referral-submitted": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "RF-04-Referral-pending": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "RF-05-Referral-provider-changed": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "RF-06-Referral-rejected": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "RF-07-Referral-approved": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "RF-08-Referral-awaiting-provider": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "RF-09-Referral-progress": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "RF-10-Referral-received": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "RF-11-Schedule-initial": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "RF-12-Mark-treatment-completed": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "RF-13-Treatment-completed": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "RF-14-Referral-triggers": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css",
+  "treatment.css"
+ ],
+ "RU-01-Documents": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "RU-02-Upload-empty": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "RU-03-Upload-files": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "RU-04-Upload-error": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "RU-05-Upload-complete": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "RU-06-View-record": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "RU-07-Record-request": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "RU-07b-Documents-requested": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "RU-07c-Multiple-requests": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "RU-07d-Requested-empty": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "RU-08-Respond-to-request": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "RU-08b-Respond-partial": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "RU-08c-Respond-upload-error": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "RU-08d-Respond-possible-match": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "RU-10-Record-request-email": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "V2-01b-Patient-drawer": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "flows.css"
+ ],
+ "V2-02-Alerts": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "attorney-sync.css"
+ ],
+ "V2-02b-Alerts-reviewed": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "attorney-sync.css"
+ ],
+ "V2-05-Overview": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "treatment.css"
+ ],
+ "V2-06A-Appointments-combined": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "treatment.css"
+ ],
+ "V2-06A-Appointments-detail-open": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css",
+  "treatment.css"
+ ],
+ "V2-06C-Calendar": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "V2-07-Orders-referrals-procedures": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "V2-07b-Orders-referrals-detail-open": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "V2-07f-Referral-approval-details": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "V2-07g-Order-approval-details": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "V2-08-Records": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "V2-08b-Records-grid": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "V2-08c-Records-upload": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "V2-08d-Records-request": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ],
+ "V2-13-Reject-dialog": [
+  "ds/sina/tokens.css",
+  "ds/sina/components/bundle.css",
+  "revamp.css"
+ ]
+}

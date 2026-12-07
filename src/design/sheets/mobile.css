@@ -1,0 +1,138 @@
+/* Case Watch — Patient Mobile App explorations (page: [HMD] Mobile App explorations) */
+:root{
+  --cw-grad: linear-gradient(160deg,#F5ECF1 0%,#E9E2F6 46%,#E6ECF8 100%);
+  --cw-primary:#8B5CF6;
+  --cw-primary-press:#7C3AED;
+  --cw-indigo:#5B4FC9;
+  --cw-lilac:#EDE9FE;
+  --cw-lilac-wash:#FAF8FF;
+  --cw-ink:#17171A;
+  --cw-body:#3C3C45;
+  --cw-muted:#6B6B76;
+  --cw-border:#ECECF0;
+  --cw-green:#2E9E6B;
+  --cw-green-wash:#E7F5EE;
+  --cw-amber:#E0A21B;
+  --cw-amber-wash:#FBF1D9;
+  --cw-red:#D6453D;
+  --cw-red-wash:#FCEAE9;
+  --cw-white:#fff;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:#EDEDF2;font-family:"Inter",-apple-system,sans-serif}
+.icon{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;display:block}
+
+/* ---- phone hardware frame ---- */
+.mb-stage{min-height:100%;display:flex;align-items:center;justify-content:center;padding:24px}
+.mb-phone{width:390px;height:844px;flex:none;background:#0B0B0E;border-radius:54px;padding:14px;box-shadow:0 40px 90px rgba(23,23,26,.28),0 2px 0 rgba(255,255,255,.04) inset;position:relative}
+.mb-phone::before{content:"";position:absolute;left:-2px;top:120px;width:3px;height:70px;background:#17171A;border-radius:2px}
+.mb-phone::after{content:"";position:absolute;right:-2px;top:150px;width:3px;height:100px;background:#17171A;border-radius:2px}
+.mb-screen{width:100%;height:100%;border-radius:40px;overflow:hidden;background:var(--cw-grad);position:relative;display:flex;flex-direction:column}
+.mb-notch{position:absolute;top:14px;left:50%;transform:translateX(-50%);width:110px;height:28px;background:#0B0B0E;border-radius:16px;z-index:5}
+.mb-statusbar{display:flex;justify-content:space-between;align-items:center;padding:18px 28px 2px;font:600 14px/1 "Inter",sans-serif;color:var(--cw-ink);flex:none}
+.mb-statusbar .mb-icons{display:flex;align-items:center;gap:5px}
+.mb-statusbar svg{width:17px;height:11px}
+
+/* ---- layout ---- */
+.mb-body{flex:1;min-height:0;overflow:auto;padding:4px 20px 0;display:flex;flex-direction:column;gap:16px}
+.mb-body::-webkit-scrollbar{display:none}
+.mb-hi{font:600 22px/28px "Inter",sans-serif;color:var(--cw-ink);margin:0}
+.mb-sub{font:400 14px/20px "Inter",sans-serif;color:var(--cw-muted);margin:2px 0 0}
+.mb-topbar{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.mb-ava{width:40px;height:40px;border-radius:50%;background:var(--cw-lilac);display:grid;place-items:center;font:600 14px "Inter",sans-serif;color:var(--cw-indigo);flex:none}
+.mb-icon-btn{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.7);display:grid;place-items:center;border:1px solid rgba(255,255,255,.6);flex:none}
+.mb-icon-btn svg{width:18px;height:18px;color:var(--cw-ink)}
+
+/* ---- mascot: Watchy ---- */
+.wat{width:64px;height:64px;position:relative;flex:none}
+.wat-body{width:100%;height:100%;border-radius:46% 54% 50% 50%/58% 58% 42% 42%;background:linear-gradient(160deg,#B39DFB,#7C3AED);position:relative;box-shadow:inset 0 -8px 12px rgba(44,20,90,.22),0 10px 18px rgba(124,58,237,.35)}
+.wat-eye{position:absolute;top:36%;width:7px;height:9px;border-radius:50%;background:#1A1230}
+.wat-eye-l{left:30%}
+.wat-eye-r{right:30%}
+.wat-cheek{position:absolute;top:50%;width:9px;height:5px;border-radius:50%;background:#F7B6C9;opacity:.85}
+.wat-cheek-l{left:17%}
+.wat-cheek-r{right:17%}
+.wat-mouth{position:absolute;top:52%;left:50%;transform:translateX(-50%);width:13px;height:7px;border-bottom:2px solid #1A1230;border-radius:0 0 50% 50%}
+.wat-antenna{position:absolute;top:-9px;left:50%;transform:translateX(-50%);width:3px;height:14px;background:#7C3AED;border-radius:2px}
+.wat-antenna::after{content:"";position:absolute;top:-7px;left:50%;transform:translateX(-50%);width:9px;height:9px;border-radius:50%;background:#FBBF24;box-shadow:0 0 10px rgba(251,191,36,.7)}
+.wat[data-mood="concerned"] .wat-mouth{border-bottom:0;border-top:2px solid #1A1230;border-radius:50% 50% 0 0;top:56%}
+.wat[data-mood="concerned"] .wat-antenna::after{background:#D6453D;box-shadow:0 0 8px rgba(214,69,61,.5)}
+.wat-lg{width:88px;height:88px}
+.wat-lg .wat-eye{width:9px;height:11px}
+.wat-lg .wat-mouth{width:17px;height:9px}
+
+/* ---- streak badge ---- */
+.mb-streak{display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 10px 0 8px;border-radius:999px;background:var(--cw-amber-wash);color:#8A5A12;font:600 13px/1 "Inter",sans-serif}
+.mb-streak svg{width:14px;height:14px;color:#E0A21B}
+
+/* ---- metric chips ---- */
+.mb-chips{display:flex;gap:10px;overflow-x:auto;padding-bottom:2px}
+.mb-chips::-webkit-scrollbar{display:none}
+.mb-chip{flex:none;min-width:112px;background:rgba(255,255,255,.72);border:1px solid rgba(255,255,255,.7);border-radius:16px;padding:10px 12px;display:flex;flex-direction:column;gap:4px}
+.mb-chip svg{width:16px;height:16px;color:var(--cw-primary)}
+.mb-chip b{font:600 15px/18px "Inter",sans-serif;color:var(--cw-ink)}
+.mb-chip span{font:500 11px/14px "Inter",sans-serif;color:var(--cw-muted)}
+
+/* ---- cards ---- */
+.mb-card{background:var(--cw-white);border-radius:20px;padding:16px;box-shadow:0 2px 10px rgba(23,23,26,.05)}
+.mb-card-coach{background:linear-gradient(135deg,#8B5CF6,#5B4FC9);color:#fff;border-radius:20px;padding:16px;display:flex;gap:12px;align-items:flex-start}
+.mb-card-coach p{margin:2px 0 12px;font:400 13px/19px "Inter",sans-serif;color:rgba(255,255,255,.92)}
+.mb-card-coach .mb-label{color:rgba(255,255,255,.75)}
+.mb-label{font:600 11px/14px "Inter",sans-serif;letter-spacing:.02em;text-transform:uppercase;color:var(--cw-muted)}
+.mb-card h3{margin:0 0 2px;font:600 15px/20px "Inter",sans-serif;color:var(--cw-ink)}
+.mb-card p{margin:0;font:400 13px/19px "Inter",sans-serif;color:var(--cw-body)}
+
+/* ---- buttons ---- */
+.mb-btn{appearance:none;border:0;cursor:pointer;height:44px;border-radius:14px;font:600 14px/1 "Inter",sans-serif;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:0 16px}
+.mb-btn-primary{background:#fff;color:var(--cw-indigo)}
+.mb-btn-primary.mb-on-light{background:var(--cw-primary);color:#fff}
+.mb-btn-ghost{background:rgba(255,255,255,.18);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.mb-btn-secondary{background:var(--cw-white);color:var(--cw-ink);border:1px solid var(--cw-border)}
+.mb-btn-block{width:100%}
+
+/* ---- today's plan list ---- */
+.mb-list{display:flex;flex-direction:column;gap:8px}
+.mb-row{display:flex;align-items:center;gap:12px;background:var(--cw-white);border-radius:16px;padding:12px 14px}
+.mb-row-ic{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;flex:none;background:var(--cw-lilac);color:var(--cw-indigo)}
+.mb-row-ic svg{width:17px;height:17px}
+.mb-row-ic[data-tone="done"]{background:var(--cw-green-wash);color:var(--cw-green)}
+.mb-row-ic[data-tone="warn"]{background:var(--cw-amber-wash);color:#8A5A12}
+.mb-row-main{flex:1;min-width:0}
+.mb-row-main b{display:block;font:600 14px/18px "Inter",sans-serif;color:var(--cw-ink)}
+.mb-row-main span{font:400 12.5px/16px "Inter",sans-serif;color:var(--cw-muted)}
+.mb-row-end{flex:none}
+.mb-check{width:24px;height:24px;border-radius:50%;border:2px solid var(--cw-border);display:grid;place-items:center}
+.mb-check[data-done="true"]{background:var(--cw-green);border-color:var(--cw-green)}
+.mb-check[data-done="true"] svg{width:13px;height:13px;color:#fff}
+
+/* ---- symptom / check-in rows (radio style) ---- */
+.mb-sym{display:flex;align-items:center;gap:12px;background:var(--cw-white);border-radius:16px;padding:13px 14px}
+.mb-sym-ic{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;flex:none}
+.mb-sym-ic svg{width:18px;height:18px;color:#fff}
+.mb-sym-main{flex:1}
+.mb-sym-main b{display:block;font:600 14px/18px "Inter",sans-serif;color:var(--cw-ink)}
+.mb-sym-main span{font:400 12px/15px "Inter",sans-serif;color:var(--cw-muted)}
+.mb-radio{width:22px;height:22px;border-radius:50%;border:2px solid var(--cw-border);flex:none}
+.mb-radio[data-done="true"]{border-color:var(--cw-primary);background:var(--cw-primary) radial-gradient(circle,#fff 0 4px,transparent 5px)}
+
+/* ---- quick-log chips ---- */
+.mb-logrow{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.mb-logchip{background:var(--cw-white);border-radius:16px;padding:12px 6px;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center}
+.mb-logchip svg{width:18px;height:18px;color:var(--cw-primary)}
+.mb-logchip span{font:500 11px/13px "Inter",sans-serif;color:var(--cw-body)}
+
+/* ---- progress ---- */
+.mb-bar{height:8px;border-radius:999px;background:var(--cw-lilac);overflow:hidden}
+.mb-bar>i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#8B5CF6,#5B4FC9)}
+
+/* ---- bottom nav ---- */
+.mb-nav{flex:none;display:flex;justify-content:space-around;align-items:center;padding:8px 8px calc(env(safe-area-inset-bottom,0px) + 10px);background:rgba(255,255,255,.86);border-top:1px solid rgba(23,23,26,.06);backdrop-filter:blur(8px)}
+.mb-nav-it{display:flex;flex-direction:column;align-items:center;gap:3px;color:var(--cw-muted);flex:1}
+.mb-nav-it svg{width:21px;height:21px}
+.mb-nav-it span{font:500 10.5px/1 "Inter",sans-serif}
+.mb-nav-it[aria-current="page"]{color:var(--cw-primary)}
+
+/* ---- speech bubble ---- */
+.mb-bubble{position:relative;background:#fff;border-radius:18px;padding:12px 14px;font:500 13.5px/19px "Inter",sans-serif;color:var(--cw-ink);box-shadow:0 2px 10px rgba(23,23,26,.06)}
+.mb-bubble::before{content:"";position:absolute;left:22px;top:-6px;width:12px;height:12px;background:#fff;transform:rotate(45deg);border-radius:2px}

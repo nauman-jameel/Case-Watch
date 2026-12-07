@@ -1,0 +1,267 @@
+/* Sina Design System project — generated from tokens.json */
+:root, [data-theme="light"] {
+  --white: #ffffff; /* White primitive. Raw value only: components never use it directly. Behind fg-inverse (light), bg-canvas (light), bg-surface (light), bg-elevated (light), bg-raised (light), fg-on-primary (light), fg-on-primary (dark). */
+  --gray-50: #f6f5f8; /* Neutral grey primitive. Raw value only: components never use it directly. Behind bg-canvas (light), fg-default (dark), bg-inverse (dark). */
+  --gray-100: #ececee; /* Neutral grey primitive. Raw value only: components never use it directly. Behind bg-muted (light). */
+  --gray-200: #e5e5e5; /* Neutral grey primitive. Raw value only: components never use it directly. Behind border-subtle (light). */
+  --gray-300: #c5c5c5; /* Neutral grey primitive. Raw value only: components never use it directly. Behind border-default (light). */
+  --gray-400: #9b9b9b; /* Neutral grey primitive. Raw value only: components never use it directly. Behind fg-muted (light), fg-secondary (dark). */
+  --gray-500: #636363; /* Neutral grey primitive. Raw value only: components never use it directly. Behind fg-secondary (light), fg-muted (dark). */
+  --gray-900: #0f0e15; /* Neutral grey primitive. Raw value only: components never use it directly. Behind fg-default (light), bg-inverse (light), fg-inverse (dark). */
+  --indigo-50: #eef2ff; /* Indigo (brand) primitive. Raw value only: components never use it directly. Behind bg-primary-faint (light). */
+  --indigo-100: #e0e7ff; /* Indigo (brand) primitive. Raw value only: components never use it directly. Behind bg-primary-subtle (light). */
+  --indigo-300: #a5b4fc; /* Indigo (brand) primitive. Raw value only: components never use it directly. Behind fg-primary (dark). */
+  --indigo-600: #4f46e5; /* Indigo (brand) primitive. Raw value only: components never use it directly. Behind bg-primary (light and dark). Chosen so a white label is 6.3:1 at rest and stays above 5:1 under the dark-mode pressed overlay, while the fill keeps 3.1:1 against the dark canvas. */
+  --indigo-800: #3730a3; /* Indigo (brand) primitive. Raw value only: components never use it directly. Behind fg-primary (light). */
+  --indigo-950: #23214d; /* Indigo (brand) primitive. Raw value only: components never use it directly. Behind bg-primary-subtle (dark). */
+  --violet-800: #5B21B6;
+  --sky-100: #e2ebf8; /* Sky (info) primitive. Raw value only: components never use it directly. Behind bg-info-subtle (light). */
+  --sky-300: #7dd3fc; /* Sky (info) primitive. Raw value only: components never use it directly. Behind fg-info (dark). */
+  --sky-800: #2f4857; /* Sky (info) primitive. Raw value only: components never use it directly. Behind fg-info (light). */
+  --sky-950: #082f49; /* Sky (info) primitive. Raw value only: components never use it directly. Behind bg-info-subtle (dark). */
+  --blue-400: #60a5fa; /* Blue (focus) primitive. Raw value only: components never use it directly. Behind border-focus (dark). */
+  --blue-600: #0066ff; /* Blue (focus) primitive. Raw value only: components never use it directly. Behind border-focus (light). */
+  --green-100: #e5f7ea; /* Green (success) primitive. Raw value only: components never use it directly. Behind bg-success-subtle (light). */
+  --green-300: #86efac; /* Green (success) primitive. Raw value only: components never use it directly. Behind fg-success (dark). */
+  --green-800: #166534; /* Green (success) primitive. Raw value only: components never use it directly. Behind fg-success (light). */
+  --green-950: #052e16; /* Green (success) primitive. Raw value only: components never use it directly. Behind bg-success-subtle (dark). */
+  --amber-100: #faf4df; /* Amber (warning) primitive. Raw value only: components never use it directly. Behind bg-warning-subtle (light). */
+  --amber-300: #fcd34d; /* Amber (warning) primitive. Raw value only: components never use it directly. Behind fg-warning (dark). */
+  --amber-800: #473f2b; /* Amber (warning) primitive. Raw value only: components never use it directly. Behind fg-warning (light). */
+  --amber-950: #451a03; /* Amber (warning) primitive. Raw value only: components never use it directly. Behind bg-warning-subtle (dark). */
+  --red-100: #ffe2e3; /* Red (danger) primitive. Raw value only: components never use it directly. Behind bg-danger-subtle (light). */
+  --red-300: #fca5a5; /* Red (danger) primitive. Raw value only: components never use it directly. Behind fg-danger (dark). */
+  --red-400: #f87171; /* Red (danger) primitive. Raw value only: components never use it directly. Behind border-danger (dark). */
+  --red-600: #dc2a04; /* Red (danger) primitive. Raw value only: components never use it directly. Behind bg-danger (light), border-danger (light). */
+  --red-700: #b91c1c; /* Red (danger) primitive. Raw value only: components never use it directly. Behind fg-danger (light), bg-danger (dark). */
+  --red-950: #450a0a; /* Red (danger) primitive. Raw value only: components never use it directly. Behind bg-danger-subtle (dark). */
+  --charcoal-600: #4c4c54; /* Neutral charcoal (dark-mode surfaces) primitive. Raw value only: components never use it directly. Behind border-default (dark). */
+  --charcoal-700: #38383e; /* Neutral charcoal (dark-mode surfaces) primitive. Raw value only: components never use it directly. Behind border-subtle (dark). */
+  --charcoal-800: #202023; /* Neutral charcoal (dark-mode surfaces) primitive. Raw value only: components never use it directly. Behind bg-elevated (dark), bg-raised (dark), bg-muted (dark). */
+  --charcoal-900: #151517; /* Neutral charcoal (dark-mode surfaces) primitive. Raw value only: components never use it directly. Behind bg-surface (dark). */
+  --charcoal-950: #0d0d0f; /* Neutral charcoal (dark-mode surfaces) primitive. Raw value only: components never use it directly. Behind bg-canvas (dark). */
+  --fg-default: var(--gray-900); /* Primary text and icons: headings, body, values, active labels. Gray-900, never pure black. */
+  --fg-secondary: var(--gray-500); /* Supporting text and icons: placeholders, captions, metadata, inactive tabs. Passes AA on surface, canvas and bg-muted. */
+  --fg-muted: var(--gray-400); /* Disabled text and icons only. Below AA on purpose: disabled content is exempt, so never carry meaning in it. */
+  --fg-inverse: var(--white); /* Text and icons on bg-inverse: tooltips and inverse chips. */
+  --bg-canvas: var(--gray-50); /* App chrome and page background: the sidebar and top navigation sit directly on it, and the white content panel (bg-surface) is inset on top of it, as in Quo. A very light cool grey in light mode; the darkest charcoal in dark mode. */
+  --bg-surface: var(--white); /* The inset content panel and the containers on it: cards, tables, panels. Not the sidebar or top navigation, which sit on bg-canvas. */
+  --bg-elevated: var(--white); /* Floating layers: popovers, menus, dialogs, toasts. Same as surface in light mode, where the shadow lifts it; one step lighter than surface in dark mode, where shadows do not show. */
+  --bg-raised: var(--white); /* Fill of inputs, selects, secondary buttons and checkbox boxes. Same as surface in light mode, where the border defines the control; one step lighter than the surface in dark mode so controls read as soft wells, the same fill a disabled control uses. */
+  --bg-muted: var(--gray-100); /* Any quiet neutral fill: the selected nav item, table row and tree row, disabled controls, neutral badges, avatars, skeleton loaders, icon wells and banners. Text on it is fg-default, or fg-muted when disabled. */
+  --bg-inverse: var(--gray-900); /* Tooltips and inverse chips. Pair with fg-inverse. */
+  --bg-scrim: rgba(15, 14, 21, 0.5); /* Dim layer behind modal dialogs. */
+  --border-subtle: var(--gray-200); /* Soft hairline: cards, dividers, table rows, container edges. */
+  --border-default: var(--gray-300); /* Boundary of form controls and outlined buttons: inputs, selects, checkboxes, radios. The edge of a flat control, as in Deputy: with no resting shadow, this 1px line and the label carry the affordance. */
+  --border-focus: var(--blue-600); /* Keyboard focus edge, and the border of a field while it is active or being typed in. Blue, not the brand indigo, so focus stays a different hue from the primary button. It is also the outer band of the shadow-focus ring. */
+  --state-hover: rgba(15, 14, 21, 0.05); /* Overlay drawn over any fill, or over a transparent ghost control, while hovered. One token for every component. */
+  --state-pressed: rgba(15, 14, 21, 0.1); /* Overlay drawn over any fill, or over a transparent ghost control, while pressed. One token for every component. */
+  --bg-success: #22a35a; /* Solid on-track fill (DS green-700): completed stepper markers, progress. Synced from the Case Watch DS. */
+  --state-primary-hover: rgba(139, 92, 246, 0.06); /* Light purple hover overlay (DS 0.33.0): drop zones. */
+  --state-primary-pressed: rgba(139, 92, 246, 0.14); /* Deeper purple pressed overlay (DS 0.33.0). */
+  --state-focus: rgba(0, 102, 255, 0.3); /* Soft focus tint: drawn as an inset 4px band inside scrollable regions (a table or a schedule) while they hold focus. The focus ring itself (shadow-focus) does not use it. */
+  --shadow: rgba(0, 0, 0, 0.16); /* Colour of every drop shadow. Stronger than before so one diffuse layer reads on the light grey page, as Deputy's popovers do. The offsets and blurs live in the shadow-sm and shadow-md effect styles. */
+  --fg-primary: var(--indigo-800); /* Brand colour for text, icons and illustrations: links, active nav icons, selected states. Links switch to fg-default with an underline on hover and press. */
+  --fg-on-primary: var(--white); /* Text and icons on solid colour fills: bg-primary, and bg-danger on destructive buttons. White in both modes. */
+  --bg-primary: #8B5CF6; /* Solid brand purple (0.34.0, matches the design system): primary buttons, selected checkboxes, switches, progress, the current stepper step. */
+  --bg-primary-faint: var(--indigo-50); /* Lightest brand tint, one step under bg-primary-subtle: large quiet areas that should read as faintly purple, such as a dialog or panel header band. Pair with fg-default or fg-primary. */
+  --bg-primary-subtle: var(--indigo-100); /* Brand tint for selected filter chips, brand badges and avatars, tonal buttons and range highlights. Selected nav items and rows use bg-muted instead. Pair with fg-primary. */
+  --fg-success: var(--green-800); /* Success text and icons: confirmations, positive changes. Pair with bg-success-subtle. */
+  --bg-success-subtle: var(--green-100); /* Success badge, alert and toast fill. Pair with fg-success. */
+  --fg-warning: var(--amber-800); /* Warning text and icons: cautions, pending states. Pair with bg-warning-subtle. */
+  --bg-warning-subtle: var(--amber-100); /* Warning badge, alert and toast fill. Pair with fg-warning. */
+  --fg-danger: var(--red-700); /* Error text and icons: field errors, failed states. Red-700, deeper than the destructive fill so it passes on bg-danger-subtle. */
+  --bg-danger: var(--red-600); /* Solid destructive fill: delete buttons. Dark mode is one step darker so the white label keeps AA under the overlays. */
+  --bg-danger-subtle: var(--red-100); /* Error badge, alert and toast fill. Pair with fg-danger. */
+  --border-danger: var(--red-600); /* Error state: the border of an invalid field. */
+  --fg-info: var(--sky-800); /* Info text and icons: neutral notices and tips. Pair with bg-info-subtle. */
+  --bg-info-subtle: var(--sky-100); /* Info badge, alert and toast fill. Pair with fg-info. */
+  --shadow-sm: 0 0 0 0 transparent; /* Resting state of inputs, cards, tables and buttons: flat, no lift, as in Deputy. The token stays so a zero effect style still exists; edges come from the border tokens. Effect style. */
+  --shadow-md: 0 4px 24px rgba(0, 0, 0, 0.16), 0 0 1px rgba(0, 0, 0, 0.16); /* Floating layers: popovers, dropdowns, modals. One wide, diffuse layer plus a hairline edge, like Deputy's popovers; nothing heavier exists. Effect style; colour comes from the shadow token. */
+  --shadow-focus: 0 0 0 2px #ffffff, 0 0 0 4px #0066ff; /* Keyboard focus ring: a 2px surface-coloured gap and a 2px border-focus band, drawn with a shadow, so it follows the element's corners and never moves layout. The gap keeps the band readable against a solid brand fill. Paired with a border-focus edge on the element itself. Effect style; colours come from bg-surface and border-focus. */
+}
+[data-theme="dark"] {
+  --state-primary-hover: rgba(185, 164, 251, 0.10);
+  --state-primary-pressed: rgba(185, 164, 251, 0.18);
+  --fg-default: var(--gray-50);
+  --fg-secondary: var(--gray-400);
+  --fg-muted: var(--gray-500);
+  --fg-inverse: var(--gray-900);
+  --bg-canvas: var(--charcoal-950);
+  --bg-surface: var(--charcoal-900);
+  --bg-elevated: var(--charcoal-800);
+  --bg-raised: var(--charcoal-800);
+  --bg-muted: var(--charcoal-800);
+  --bg-inverse: var(--gray-50);
+  --bg-scrim: rgba(0, 0, 0, 0.6);
+  --border-subtle: var(--charcoal-700);
+  --border-default: var(--charcoal-600);
+  --border-focus: var(--blue-400);
+  --state-hover: rgba(255, 255, 255, 0.05);
+  --state-pressed: rgba(255, 255, 255, 0.1);
+  --state-focus: rgba(96, 165, 250, 0.4);
+  --shadow: rgba(0, 0, 0, 0.3);
+  --fg-primary: var(--indigo-300);
+  --fg-on-primary: var(--white);
+  --bg-primary: var(--indigo-600);
+  --bg-primary-faint: color-mix(in srgb, var(--indigo-950) 45%, var(--bg-surface));
+  --bg-primary-subtle: var(--indigo-950);
+  --fg-success: var(--green-300);
+  --bg-success-subtle: var(--green-950);
+  --fg-warning: var(--amber-300);
+  --bg-warning-subtle: var(--amber-950);
+  --fg-danger: var(--red-300);
+  --bg-danger: var(--red-700);
+  --bg-danger-subtle: var(--red-950);
+  --border-danger: var(--red-400);
+  --fg-info: var(--sky-300);
+  --bg-info-subtle: var(--sky-950);
+  --shadow-sm: 0 0 0 0 transparent;
+  --shadow-md: 0 4px 24px rgba(0, 0, 0, 0.3), 0 0 1px rgba(0, 0, 0, 0.3);
+  --shadow-focus: 0 0 0 2px #151517, 0 0 0 4px #60a5fa;
+}
+:root {
+  --space-2: 2px; /* Half step for micro gaps: a title above its subtitle, tight chip rows, icon nudges. */
+  --space-4: 4px; /* Hairline gap: icon to badge, label to value, inside dense table cells. */
+  --space-8: 8px; /* Gap between related controls: icon and label, button next to button, tight list rows. */
+  --space-12: 12px; /* Horizontal padding inside buttons and inputs; padding of list rows. */
+  --space-16: 16px; /* Default gap between stacked fields; padding inside cards; side padding of the page below 640px. */
+  --space-20: 20px; /* Padding inside dialogs and side panels; gap between a section title and its content. */
+  --space-24: 24px; /* Gap between cards; side padding of the page on desktop. */
+  --space-32: 32px; /* Between a page header and its content; between a filter bar and the table below it. */
+  --space-48: 48px; /* Between page sections; vertical padding of a page region. */
+  --space-64: 64px; /* Breathing room around empty states and sign-in screens. */
+  --radius-sm: 4px; /* Small marks: badges, checkboxes, tags, inline code, tooltips, segmented items, progress bars and text skeletons. A 4px corner, so a 20px badge or a 16px checkbox never turns into a pill or a circle. */
+  --radius-md: 8px; /* Controls and fields: buttons, icon buttons, text inputs, selects, textareas, filter chips, nav items, pagination pages, menu items and options, date and time cells, the segmented track. An 8px corner, never fully rounded in Sina. */
+  --radius-lg: 12px; /* Containers and panels: the inset app panel, cards, tables, alerts, menus, popovers. A 12px corner. */
+  --radius-xl: 12px; /* Large surfaces: modals, dialogs, hero wrappers. */
+  --radius-full: 9999px; /* Shapes that are circular by nature only: radio buttons, switch tracks and thumbs, avatars, status dots, stepper markers and circular skeletons. Not for buttons, badges, chips or nav items in Sina. */
+  --size-control-sm: 32px; /* Compact button, input and select: dense toolbars and table filters. */
+  --size-control-md: 40px; /* Default button, input and select. */
+  --size-control-lg: 48px; /* Large button, input and select: sign-in and empty-state actions. */
+  --size-icon-sm: 16px; /* Icon beside body-base text and inside buttons. */
+  --size-icon-md: 20px; /* Standalone icon buttons and navigation. */
+  --size-icon-lg: 24px; /* Icon in empty states and large callouts. */
+  --size-hit-min: 44px; /* Minimum touch target. Controls smaller than this get an invisible hit area on touch screens. */
+  --duration-fast: 90ms; /* Hover and press feedback. */
+  --duration-base: 160ms; /* Most transitions: toggles, tabs, menus opening. */
+  --duration-slow: 240ms; /* Dialogs and large surfaces entering. */
+  --duration-shake: 400ms; /* The one-time error shake on a control that holds wrong data. */
+  --ease-standard: cubic-bezier(0.32, 0.72, 0, 1); /* Default easing for every transition. */
+  --ease-linear: linear; /* Spinners and progress indicators only. */
+  --border-width: 1px; /* Width of every border and divider: cards, inputs, tables. */
+  --z-sticky: 10; /* Sticky table headers and the sticky top bar. Above page content, below anything that floats. */
+  --z-dropdown: 20; /* Menus, popovers and select lists that open over content. */
+  --z-modal: 30; /* Scrim, dialog and side panel. Covers the sticky layer and open menus. */
+  --z-toast: 40; /* Toasts. Stay visible above an open dialog. */
+  --z-tooltip: 50; /* Tooltips. The topmost layer, so they show over everything including dialogs. */
+  --font-weight-regular: 400; /* Body text and code. */
+  --font-weight-medium: 500; /* Labels (buttons, field labels, tabs, table headers, badges) and the titles of compact items such as alerts, toasts, settings rows and cards. */
+  --font-weight-semibold: 600; /* heading-md, heading-sm, overline, and inline emphasis (strong). */
+  --font-weight-bold: 700; /* display and heading-lg: key numbers and page titles. */
+  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --text-display: 700 32px/40px var(--font-sans); /* Largest text in the app: key numbers such as KPIs and prices (the Stat value), and the rare in-app hero moment like a welcome screen. Numbers take tabular figures. Under 640px: 28px / 36px. */
+  --text-heading-lg: 600 24px/32px var(--font-sans); /* Large title for pages with few elements: sign-in, welcome and full-page empty states. Not the title inside the app shell, which is heading-md (.page-title). */
+  --text-heading-md: 600 20px/28px var(--font-sans); /* Page title inside the app shell (.page-title), and section titles: settings groups, table blocks. One page title per screen. */
+  --text-heading-sm: 600 18px/26px var(--font-sans); /* Dialog and side panel titles, sub-section titles inside a page, product name in the nav, chart titles. */
+  --text-body-lg: 400 16px/24px var(--font-sans); /* Intro text under a page title, long descriptions, and input text on phones (inputs move to this size below 640px). */
+  --text-body-base: 400 14px/20px var(--font-sans); /* Default UI text: table cells, input values, menu items, descriptions, toast and alert text. */
+  --text-body-sm: 400 12px/16px var(--font-sans); /* Helper and error text, timestamps, captions, tooltips, chart axes. Also the style to use for a caption. */
+  --text-label-lg: 500 16px/24px var(--font-sans); /* Large buttons and large segmented controls, and the titles of cards, the top bar and empty states. */
+  --text-label-base: 500 14px/20px var(--font-sans); /* Medium buttons, field labels, tabs, nav and sidebar links, list-item titles, the primary table column, and the title above a description in an alert, toast or settings row. Label is medium-weight text that names something, interactive or not. */
+  --text-label-sm: 500 12px/16px var(--font-sans); /* Small buttons, table headers, badges, chips, stepper labels, keyboard hints, avatar initials. */
+  --text-overline: 600 12px/16px var(--font-sans); /* Sidebar group labels, table group rows and section eyebrows. Always uppercase. Set uppercase. */
+  --text-code: 400 13px/20px var(--font-mono); /* IDs, keys, inline code and code blocks. */
+}
+.display {
+  font-family: var(--font-sans);
+  font-size: 32px;
+  line-height: 40px;
+  font-weight: 700;
+  letter-spacing: 0em;
+}
+.heading-lg {
+  font-family: var(--font-sans);
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 600;
+  letter-spacing: 0em;
+}
+.heading-md {
+  font-family: var(--font-sans);
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 600;
+  letter-spacing: 0em;
+}
+.heading-sm {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  line-height: 26px;
+  font-weight: 600;
+  letter-spacing: 0em;
+}
+.body-lg {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  letter-spacing: 0em;
+}
+.body-base {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+  letter-spacing: 0em;
+}
+.body-sm {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 400;
+  letter-spacing: 0em;
+}
+.label-lg {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 500;
+  letter-spacing: 0em;
+}
+.label-base {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  letter-spacing: 0em;
+}
+.label-sm {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  letter-spacing: 0em;
+}
+.overline {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+}
+.code {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: 20px;
+  font-weight: 400;
+  letter-spacing: 0em;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("/ds/sina/fonts/inter-latin-wght-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
